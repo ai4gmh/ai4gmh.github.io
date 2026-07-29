@@ -1,0 +1,69 @@
+{
+  "groups": [
+    {
+      "role": "Principal Investigator",
+      "members": [
+        {
+          "name": "Ishtiaque Ahmed",
+          "title": "Principal Investigator",
+          "affiliation": "Associate Professor, Department of Computer Science, University of Toronto",
+          "bio": "Leads the project's overall research direction and community partnerships.",
+          "email": "ishtiaque@cs.toronto.edu",
+          "website": "https://www.ishtiaque.net/",
+          "photo": "./assets/people/ishtiaque_photo.jpg"
+        }
+      ]
+    },
+    {
+      "role": "Co-Principal Investigators",
+      "members": [
+        {
+          "name": "Dr. John Smith",
+          "title": "Co-Principal Investigator",
+          "affiliation": "Department of Psychiatry, University Name",
+          "bio": "Provides clinical and mental-health-systems expertise.",
+          "email": "john.smith@example.edu",
+          "website": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "role": "Project Manager",
+      "members": [
+        {
+          "name": "Alex Rahman",
+          "title": "Project Manager",
+          "affiliation": "University Name",
+          "bio": "Coordinates day-to-day operations, partnerships, and data governance.",
+          "email": "alex.rahman@example.edu",
+          "website": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "role": "Team Members",
+      "members": [
+        {
+          "name": "Priya Chowdhury",
+          "title": "PhD Student",
+          "affiliation": "University Name",
+          "bio": "Works on mixed-methods analysis of counseling records.",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Samuel Osei",
+          "title": "Research Assistant",
+          "affiliation": "University Name",
+          "bio": "Supports data annotation and literature review.",
+          "email": "",
+          "website": "",
+          "photo": ""
+        }
+      ]
+    }
+  ]
+}
