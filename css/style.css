@@ -170,7 +170,7 @@ body.home .wrap {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.05fr 5fr;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 2fr);
   gap: 32px;
   align-items: center;
 }
@@ -273,9 +273,9 @@ h1.display em {
   position: relative;
   border-radius: var(--radius);
   overflow: hidden;
-    width: 900px;
-    height: 500px;
-  aspect-ratio: 4 / 5;
+    width: 100%;
+    height: auto;
+  aspect-ratio: 9 / 5;
   box-shadow: 0 14px 30px rgba(31, 46, 40, 0.14);
 }
 
@@ -570,7 +570,20 @@ h2.h2 {
   padding: 3px 10px;
   border-radius: 999px;
 }
-.pub-item .pub-links { margin-top: 10px; font-size: 0.85rem; display: flex; gap: 14px; }
+.pub-item .pub-links { margin-top: 10px; font-size: 0.85rem; display: flex; gap: 14px; flex-wrap: wrap; }
+.pub-item h3 a { color: inherit; text-decoration: none; }
+.pub-item h3 a:hover { text-decoration: underline; }
+.pub-item .pub-banner {
+  display: block;
+  max-width: none;
+  width: calc(100% + 48px);
+  max-height: 260px;
+  object-fit: cover;
+  margin: -20px -24px 16px;
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--bg-alt);
+}
+.pub-item.has-banner { overflow: hidden; }
 
 .empty-state {
   text-align: center;
@@ -716,3 +729,23 @@ footer {
   z-index: 100;
 }
 .skip-link:focus { left: 10px; top: 10px; }
+
+/* Image credits (required by CC BY / CC BY-SA licences) */
+.slide-credit {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.68rem;
+  font-weight: 400;
+  opacity: 0.8;
+  color: inherit;
+  text-decoration: none;
+}
+.slide-credit:hover { text-decoration: underline; opacity: 1; }
+.pub-item .pub-banner-credit {
+  display: block;
+  margin: -12px 0 12px;
+  font-size: 0.7rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.pub-item .pub-banner-credit:hover { text-decoration: underline; }

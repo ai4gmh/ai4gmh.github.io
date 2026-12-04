@@ -1,37 +1,37 @@
 [
   {
-    "date": "2026-06-28",
-    "title": "Beyond Risk accepted for presentation at CHI 2027",
+    "date": "2026-11-24",
+    "title": "Arid Hasan presents Participatory Causal Reasoning at the MEXA Research Spotlight",
+    "tag": "Talk",
+    "summary": "At MEXA Research Spotlight Session 03, PhD student Md Arid Hasan presented an update on our project, Culturally Aligned Generative AI to Support Para-Counsellors in Low-Resource Mental Health Settings, led by Syed Ishtiaque Ahmed. The talk introduced participatory causal reasoning, a term coined in our newly accepted paper, and shared how lived-experience knowledge, culturally grounded causal models, and LLMs can help para-counsellors in Bangladesh understand and respond to local expressions of distress.",
+    "link": "https://docs.neuromatch.io/p/AlVRH_qzpY_4oV/Research-Spotlight"
+  },
+  {
+    "date": "2026-11-24",
+    "title": "Co-design workshop and meeting with para-counsellors",
+    "tag": "Fieldwork",
+    "summary": "The team held a co-design workshop and meeting with para-counsellors to shape how the AI assistant should support their session preparation and follow-up in practice.",
+    "link": ""
+  },
+  {
+    "date": "2026-11-23",
+    "title": "Our project featured in U of T News",
+    "tag": "Media",
+    "summary": "U of T News covered our Wellcome Trust–funded project building a culturally grounded generative AI assistant for para-counsellors in Bangladesh, in partnership with SAJIDA Foundation and mPower Social Enterprises.",
+    "link": "https://www.utoronto.ca/news/u-t-led-project-explores-use-ai-assist-mental-health-workers-bangladesh"
+  },
+  {
+    "date": "2026-07-01",
+    "title": "Culturally grounded counseling support paper published at CLPsych 2026",
     "tag": "Publication",
-    "summary": "Our proposal reframing protective factors in mental health datasets has been accepted for the CHI 2027 conference.",
-    "link": ""
+    "summary": "“Enhancing Mental Health Counseling Support in Bangladesh using Culturally-Grounded Knowledge” appeared at the 11th Workshop on Computational Linguistics and Clinical Psychology (CLPsych 2026).",
+    "link": "https://aclanthology.org/2026.clpsych-1.13/"
   },
   {
-    "date": "2026-05-14",
-    "title": "New partnership with community counseling centers",
-    "tag": "Partnership",
-    "summary": "We've begun a collaboration with two community counseling centers to expand our de-identified dataset responsibly.",
-    "link": ""
-  },
-  {
-    "date": "2026-04-02",
-    "title": "Priya Chowdhury joins the team as PhD student",
-    "tag": "Team",
-    "summary": "Priya joins the project to work on mixed-methods analysis of counseling records.",
-    "link": ""
-  },
-  {
-    "date": "2026-02-20",
-    "title": "Project receives seed funding renewal",
-    "tag": "Funding",
-    "summary": "The Mental Health Project's seed funding has been renewed for another year, supporting continued data work and community partnerships.",
-    "link": ""
-  },
-  {
-    "date": "2026-01-10",
-    "title": "Kickoff workshop with community health workers",
-    "tag": "Event",
-    "summary": "We hosted a half-day workshop with community health workers to ground our screening-tool research in frontline experience.",
+    "date": "2026-05-15",
+    "title": "ACL 2026 Full Conference Registration Award",
+    "tag": "Award",
+    "summary": "Md Arid Hasan received an ACL 2026 Full Conference Registration Award through the Workshop on Computational Linguistics and Clinical Psychology (CLPsych) to present our counseling support work.",
     "link": ""
   }
 ]

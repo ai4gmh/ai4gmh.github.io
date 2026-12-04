@@ -48,7 +48,11 @@ function renderPreviewPeople(data) {
     .map(
       (m) => `
     <div class="card">
-      <div class="avatar">${initials(m.name)}</div>
+      ${
+        m.photo
+          ? `<img src="${escapeAttr(m.photo)}" alt="${escapeAttr(m.name)}" class="avatar" style="border-radius:50%;object-fit:cover;">`
+          : `<div class="avatar">${initials(m.name)}</div>`
+      }
       <h3>${escapeHTML(m.name)}</h3>
       <div class="role">${escapeHTML(m.title || m.role)}</div>
       <div class="aff">${escapeHTML(m.affiliation)}</div>
@@ -64,9 +68,16 @@ function renderPreviewPubs(pubs) {
   container.innerHTML = sorted
     .map(
       (p) => `
-    <div class="pub-item">
+    <div class="pub-item${p.image ? " has-banner" : ""}">
+      ${p.image ? `<img class="pub-banner" src="${escapeAttr(p.image)}" alt="${escapeAttr(p.title)}" loading="lazy">${
+        p.imageCredit ? `<a class="pub-banner-credit" href="${escapeAttr(p.imageCreditUrl || "#")}" target="_blank" rel="noopener">${escapeHTML(p.imageCredit)}</a>` : ""
+      }` : ""}
       <div class="pub-year">${p.year}</div>
-      <h3>${escapeHTML(p.title)}</h3>
+      <h3>${
+        p.url
+          ? `<a href="${escapeAttr(p.url)}" target="_blank" rel="noopener">${escapeHTML(p.title)}</a>`
+          : escapeHTML(p.title)
+      }</h3>
       <div class="meta">${escapeHTML(p.authors.join(", "))} — ${escapeHTML(
         p.venue
       )}</div>
@@ -88,7 +99,11 @@ function renderNewsStrip(items) {
       <div class="news-date">${formatDate(item.date)}</div>
       <div>
         ${item.tag ? `<span class="news-tag">${escapeHTML(item.tag)}</span>` : ""}
-        <h3>${escapeHTML(item.title)}</h3>
+        <h3>${
+          item.link
+            ? `<a href="${escapeAttr(item.link)}" target="_blank" rel="noopener">${escapeHTML(item.title)}</a>`
+            : escapeHTML(item.title)
+        }</h3>
         <p>${escapeHTML(item.summary)}</p>
       </div>
     </div>`
@@ -97,7 +112,9 @@ function renderNewsStrip(items) {
 }
 
 function formatDate(iso) {
-  const d = new Date(iso);
+  // Parse "YYYY-MM-DD" as a local date so it doesn't shift a day west of UTC.
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+  const d = m ? new Date(+m[1], +m[2] - 1, +m[3]) : new Date(iso);
   if (isNaN(d)) return iso;
   return d.toLocaleDateString(undefined, {
     year: "numeric",
@@ -110,6 +127,10 @@ function escapeHTML(str) {
   const div = document.createElement("div");
   div.textContent = str ?? "";
   return div.innerHTML;
+}
+
+function escapeAttr(str) {
+  return escapeHTML(str).replace(/"/g, "&quot;");
 }
 
 function renderPartners(partners) {

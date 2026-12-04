@@ -67,10 +67,25 @@ function renderPubItem(pub) {
   if (pub.pdf) links.push(`<a href="${escapeAttr(pub.pdf)}" target="_blank" rel="noopener">PDF</a>`);
   if (pub.doi) links.push(`<a href="https://doi.org/${escapeAttr(pub.doi)}" target="_blank" rel="noopener">DOI</a>`);
 
+  if (pub.url) links.unshift(`<a href="${escapeAttr(pub.url)}" target="_blank" rel="noopener">Paper page</a>`);
+
+  const title = pub.url
+    ? `<a href="${escapeAttr(pub.url)}" target="_blank" rel="noopener">${escapeHTML(pub.title)}</a>`
+    : escapeHTML(pub.title);
+
   return `
-    <article class="pub-item">
+    <article class="pub-item${pub.image ? " has-banner" : ""}">
+      ${
+        pub.image
+          ? `<img class="pub-banner" src="${escapeAttr(pub.image)}" alt="${escapeAttr(pub.title)}" loading="lazy">${
+              pub.imageCredit
+                ? `<a class="pub-banner-credit" href="${escapeAttr(pub.imageCreditUrl || "#")}" target="_blank" rel="noopener">${escapeHTML(pub.imageCredit)}</a>`
+                : ""
+            }`
+          : ""
+      }
       <div class="pub-year">${pub.year}</div>
-      <h3>${escapeHTML(pub.title)}</h3>
+      <h3>${title}</h3>
       <div class="meta">${escapeHTML(pub.authors.join(", "))} — <em>${escapeHTML(pub.venue)}</em></div>
       ${pub.abstract ? `<p class="abstract">${escapeHTML(pub.abstract)}</p>` : ""}
       ${

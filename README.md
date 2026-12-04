@@ -99,3 +99,16 @@ with the person's initials instead.
 All colors, fonts, and spacing are defined as CSS variables at the top of
 `css/style.css` (the `:root` block) — change a value there to re-theme the
 whole site at once.
+
+## Image credits
+
+Hero slider and publication banner photos are hot-linked from Wikimedia
+Commons under open licences; each photo shows its credit on the page.
+
+- *Community health worker in the Korail slum, Dhaka, Bangladesh* — DFID, CC BY-SA 2.0
+- *A community health worker conducting a survey in the Korail slum, Bangladesh* — DFID, CC BY 2.0
+- *Bangladesh Village Landscape* — Nasir Khan Saikat, CC BY-SA 2.0
+- *Winter morning of Bangladeshi village* — Yousufali706, CC BY-SA 4.0
+
+To self-host instead, download each image into `assets/` and change the
+`image` field in `data/gallery.json` / `data/publications.json`.

@@ -1,6 +1,30 @@
 [
-  { "image": "", "caption": "Fieldwork with community health workers", "alt": "Team conducting community fieldwork" },
-  { "image": "", "caption": "Weekly lab meeting", "alt": "Research team in a meeting" },
-  { "image": "", "caption": "Workshop on protective factors", "alt": "Workshop session" },
-  { "image": "", "caption": "Dataset annotation sprint", "alt": "Team annotating data" }
+  {
+    "image": "https://ai4gmh.cs.toronto.edu/assests/banners/PCR_overview.jpg",
+    "credit": "Hasan et al. 2027 (CHI)",
+    "creditUrl": "#",
+    "caption": "Participatory Causal Reasoning",
+    "alt": "Methods for Participatory Causal Reason"
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/A_community_health_worker_conducting_a_survey_in_the_Korail_slum,_Bangladesh_%288630810827%29.jpg/1280px-A_community_health_worker_conducting_a_survey_in_the_Korail_slum,_Bangladesh_%288630810827%29.jpg",
+    "credit": "Photo: DFID – UK Department for International Development, CC BY 2.0, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:A_community_health_worker_conducting_a_survey_in_the_Korail_slum,_Bangladesh_%288630810827%29.jpg",
+    "caption": "Frontline mental health support happens in homes and communities",
+    "alt": "A community health worker conducting a household survey in Dhaka"
+  },
+  {
+    "image": "https://ai4gmh.cs.toronto.edu/assests/banners/methodology.png",
+    "credit": "Hasan et al. 2026 (CLPsych)",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Community_health_worker_in_the_Korail_slum,_Dhaka,_Bangladesh_%288404290653%29.jpg",
+    "caption": "AI system to help para-counselor/community health worker",
+    "alt": "AI system to help para-counselor/community health worker"
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Winter_morning_of_Bangladeshi_village.jpg/1280px-Winter_morning_of_Bangladeshi_village.jpg",
+    "credit": "Photo: Yousufali706, CC BY-SA 4.0, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Winter_morning_of_Bangladeshi_village.jpg",
+    "caption": "Grounding AI in local language, culture, and lived experience",
+    "alt": "Winter morning in a Bangladeshi village"
+  }
 ]

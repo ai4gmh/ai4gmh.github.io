@@ -37,7 +37,9 @@ function renderNewsCard(item) {
 }
 
 function formatDate(iso) {
-  const d = new Date(iso);
+  // Parse "YYYY-MM-DD" as a local date so it doesn't shift a day west of UTC.
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+  const d = m ? new Date(+m[1], +m[2] - 1, +m[3]) : new Date(iso);
   if (isNaN(d)) return iso;
   return d.toLocaleDateString(undefined, {
     year: "numeric",

@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-06-30",
+    "title": "Why protective factors deserve equal billing with risk",
+    "author": "Jane Doe",
+    "tags": ["mental health", "data ethics"],
+    "excerpt": "Most mental health datasets are built to catch what's going wrong. What happens when we also measure what's going right?",
+    "content": "Most mental health datasets are built to catch what's going wrong. Risk categories are detailed, standardized, and heavily instrumented. Protective factors — the relationships, routines, and resources that help someone cope — are often an afterthought, if they're recorded at all.\n\nIn our recent analysis of a community counseling dataset, we found protective factors were actually tagged more densely per case than triggering events. Yet the field's tools, taxonomies, and models are still built almost entirely around risk. This post walks through what that asymmetry looks like in practice, and why we think closing it matters for the people these systems are meant to serve."
+  },
+  {
+    "date": "2026-05-20",
+    "title": "Fieldnotes: a workshop with community health workers",
+    "author": "Alex Rahman",
+    "tags": ["fieldwork", "HCI"],
+    "excerpt": "A short recap of what we heard directly from the people doing mental health screening on the ground.",
+    "content": "We spent a half-day workshop with community health workers who conduct mental health screening as part of broader home visits. A few things stood out.\n\nFirst, screening rarely happens in isolation — it's woven into conversations about nutrition, housing, and childcare. Second, literacy-sensitive design isn't optional; several workers described adapting written tools into spoken, conversational formats on the spot. Third, trust is the real bottleneck, not the screening instrument itself.\n\nThese observations are shaping how we think about the next phase of our screening-tool research."
+  },
+  {
+    "date": "2026-03-11",
+    "title": "What we mean by 'AI-assisted', not 'AI-driven'",
+    "author": "John Smith",
+    "tags": ["AI", "ethics"],
+    "excerpt": "A short note on the language we use when describing how AI fits into mental health support.",
+    "content": "We're careful to say 'AI-assisted' rather than 'AI-driven' when describing our work, and it's not just a semantic preference.\n\n'AI-driven' implies the system is making decisions. In our work, the model's role is narrower: surfacing patterns in de-identified data that a human researcher or clinician then interprets. That distinction matters for how we design evaluations, how we talk to community partners, and how we think about accountability when something goes wrong."
+  }
+]

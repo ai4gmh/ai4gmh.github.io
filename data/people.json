@@ -4,7 +4,7 @@
       "role": "Principal Investigator",
       "members": [
         {
-          "name": "Ishtiaque Ahmed",
+          "name": "Syed Ishtiaque Ahmed",
           "title": "Principal Investigator",
           "affiliation": "Associate Professor, Department of Computer Science, University of Toronto",
           "bio": "Leads the project's overall research direction and community partnerships.",
@@ -18,47 +18,233 @@
       "role": "Co-Principal Investigators",
       "members": [
         {
-          "name": "Dr. John Smith",
+          "name": "Dr. Helal Uddin Ahmed",
           "title": "Co-Principal Investigator",
-          "affiliation": "Department of Psychiatry, University Name",
-          "bio": "Provides clinical and mental-health-systems expertise.",
-          "email": "john.smith@example.edu",
-          "website": "",
-          "photo": ""
-        }
-      ]
-    },
-    {
-      "role": "Project Manager",
-      "members": [
-        {
-          "name": "Alex Rahman",
-          "title": "Project Manager",
-          "affiliation": "University Name",
-          "bio": "Coordinates day-to-day operations, partnerships, and data governance.",
-          "email": "alex.rahman@example.edu",
-          "website": "",
-          "photo": ""
-        }
-      ]
-    },
-    {
-      "role": "Team Members",
-      "members": [
-        {
-          "name": "Priya Chowdhury",
-          "title": "PhD Student",
-          "affiliation": "University Name",
-          "bio": "Works on mixed-methods analysis of counseling records.",
+          "affiliation": "Psychiatrist, mPower Social Enterprises",
+          "bio": "Provides psychiatric and clinical expertise for the project.",
           "email": "",
           "website": "",
           "photo": ""
         },
         {
-          "name": "Samuel Osei",
-          "title": "Research Assistant",
-          "affiliation": "University Name",
-          "bio": "Supports data annotation and literature review.",
+          "name": "Rubina Jahan Rumi",
+          "title": "Co-Principal Investigator",
+          "affiliation": "Clinical Psychologist, SAJIDA Foundation",
+          "bio": "Brings clinical psychology and para-counselling practice expertise.",
+          "email": "rubina.jahan@sajida.org",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Farig Yousuf Sadeque",
+          "title": "Co-Principal Investigator",
+          "affiliation": "Associate Professor, Machine Learning and Natural Language Processing; mPower Social Enterprises",
+          "bio": "Contributes machine learning and natural language processing expertise.",
+          "email": "farig@mpower-social.com",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Dr. Abu Md. Akteruzzaman Bhuiyan",
+          "title": "Co-Principal Investigator",
+          "affiliation": "Public Health Informatics and HIS, mPower Social Enterprises",
+          "bio": "Contributes public health informatics and health information systems expertise.",
+          "email": "akteruzzaman@mpower-social.com",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Joysree Devi",
+          "title": "Co-Principal Investigator",
+          "affiliation": "Psychologist and Person with Lived Experience, SAJIDA Foundation",
+          "bio": "Brings both professional psychology and lived-experience perspectives to the project.",
+          "email": "joysree@sajida.org",
+          "website": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "role": "Steering Committee & Advisors",
+      "members": [
+        {
+          "name": "Safayat Mahmud",
+          "title": "Collaborator, Steering Committee",
+          "affiliation": "Pharmaceutical Strategist and Mental Health Advocate, Unimed Unihealth; LESEN Bangladesh",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Md Fazlul Hoque",
+          "title": "Collaborator, Steering Committee",
+          "affiliation": "Deputy CEO, SAJIDA Foundation",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Mridul Chowdhury",
+          "title": "Collaborator, Technical Advisor & Steering Committee",
+          "affiliation": "CEO, mPower Social Enterprises",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "role": "Project Coordination",
+      "members": [
+        {
+          "name": "Md. Enamul Haque",
+          "title": "Project Director",
+          "affiliation": "mPower Social Enterprises",
+          "bio": "Coordinates technology-related project activities.",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Ashraful Alam",
+          "title": "Senior Research Manager",
+          "affiliation": "mPower Social Enterprises",
+          "bio": "Leads local coordination and management of the generative AI project.",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Hasney Jannat",
+          "title": "Program Coordinator (Mental Health)",
+          "affiliation": "Manager, Mental Health, SAJIDA Foundation",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "role": "Student Researchers",
+      "members": [
+        {
+          "name": "Md Arid Hasan",
+          "title": "PhD Student",
+          "affiliation": "Department of Computer Science, University of Toronto",
+          "bio": "Leads the research team, working on culturally grounded AI for para-counsellors and participatory causal reasoning.",
+          "email": "",
+          "website": "https://aridhasan.github.io/",
+          "photo": "./assets/people/arid_photo.png"
+        },
+        {
+          "name": "Zarif Masud",
+          "title": "PhD Student",
+          "affiliation": "University of Toronto",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Iffat Jahan Antara",
+          "title": "MSc Student",
+          "affiliation": "University of Toronto",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "role": "Research Team",
+      "members": [
+        {
+          "name": "Anup Kumar Paul",
+          "title": "Researcher (Public Health)",
+          "affiliation": "",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Aniqa Masnun Torfa",
+          "title": "Research Officer (Psychologist)",
+          "affiliation": "",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Jawad Ahmed",
+          "title": "Researcher (Linguistics)",
+          "affiliation": "",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "role": "AI/ML & Engineering Team",
+      "members": [
+        {
+          "name": "Md. Mahamudur Rahman",
+          "title": "Technology Team Lead",
+          "affiliation": "",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Asif Pervez Polok",
+          "title": "Senior AI/ML Engineer",
+          "affiliation": "mPower Social Enterprises",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Abdul Monaf Chowdhury",
+          "title": "ML Engineer, AI/ML Coordinator",
+          "affiliation": "mPower Social Enterprises",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Probahita Nuzhat",
+          "title": "ML Engineer",
+          "affiliation": "mPower Social Enterprises",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Prasshant Kumar",
+          "title": "Database Engineer",
+          "affiliation": "",
+          "bio": "",
+          "email": "",
+          "website": "",
+          "photo": ""
+        },
+        {
+          "name": "Zahinur Rahman",
+          "title": "DevOps / MLOps Engineer",
+          "affiliation": "",
+          "bio": "",
           "email": "",
           "website": "",
           "photo": ""

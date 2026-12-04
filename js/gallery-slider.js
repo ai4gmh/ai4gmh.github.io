@@ -23,7 +23,11 @@ document.addEventListener("DOMContentLoaded", async () => {
       <div class="slide tone-${i % 4}" ${
         s.image ? `style="background-image:url('${escapeAttr(s.image)}')"` : ""
       } role="img" aria-label="${escapeAttr(s.alt || s.caption || "")}">
-        <div class="slide-caption">${escapeHTML(s.caption || "")}</div>
+        <div class="slide-caption">${escapeHTML(s.caption || "")}${
+          s.credit
+            ? `<a class="slide-credit" href="${escapeAttr(s.creditUrl || "#")}" target="_blank" rel="noopener">${escapeHTML(s.credit)}</a>`
+            : ""
+        }</div>
       </div>`
     )
     .join("");

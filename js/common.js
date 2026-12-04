@@ -23,9 +23,10 @@ async function loadData(path) {
 function initials(name) {
   return name
     .split(" ")
-    .filter(Boolean)
+    .filter((n) => n && !/^(dr|prof|mr|ms|mrs|md)\.?$/i.test(n))
     .map((n) => n[0])
-    .slice(0, 2)
+    .filter((c) => /[A-Za-z]/.test(c))
     .join("")
+    .replace(/^(.).*(.)$/, "$1$2")
     .toUpperCase();
 }

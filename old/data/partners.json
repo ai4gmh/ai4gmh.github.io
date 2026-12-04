@@ -1,0 +1,6 @@
+[
+  { "name": "University of Toronto", "role": "Lead Institution", "logo": "assets/partners/uoft.png", "url": "https://www.utoronto.ca" },
+  { "name": "Wellcome Trust", "role": "Funding Partner", "logo": "assets/partners/wellcome.png", "url": "https://wellcome.org/" },
+  { "name": " mPower Social Enterprises", "role": "Partner", "logo": "assets/partners/mPower.png", "url": "https://mpower-social.com" },
+  { "name": "Sajida Foundation", "role": "Partner", "logo": "assets/partners/sajida_f.webp", "url": "https://www.sajida.org" }
+]
