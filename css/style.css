@@ -294,6 +294,8 @@ h1.display em {
   color: #fdfcf9;
   background-size: cover;
   background-position: center;
+    background-repeat: no-repeat;
+    background-color: #1f2e28;
 }
 
 /* Cycle through the palette so image-less placeholder cards still feel

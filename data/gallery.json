@@ -1,6 +1,6 @@
 [
   {
-    "image": "https://ai4gmh.cs.toronto.edu/assests/banners/PCR_overview.jpg",
+    "image": "https://ai4gmh.cs.toronto.edu/assets/banners/PCR_overview.jpg",
     "credit": "Hasan et al. 2027 (CHI)",
     "creditUrl": "#",
     "caption": "Participatory Causal Reasoning",
@@ -14,7 +14,7 @@
     "alt": "A community health worker conducting a household survey in Dhaka"
   },
   {
-    "image": "https://ai4gmh.cs.toronto.edu/assests/banners/methodology.png",
+    "image": "https://ai4gmh.cs.toronto.edu/assets/banners/methodology.png",
     "credit": "Hasan et al. 2026 (CLPsych)",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Community_health_worker_in_the_Korail_slum,_Dhaka,_Bangladesh_%288404290653%29.jpg",
     "caption": "AI system to help para-counselor/community health worker",

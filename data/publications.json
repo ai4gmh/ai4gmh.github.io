@@ -21,12 +21,12 @@
       "HCI"
     ],
     "abstract": "We introduce Participatory Causal Reasoning, an approach for eliciting and negotiating accounts of distress, intervention, and outcome together with para-counsellors, clinicians, and people with lived experience in Bangladesh. The work examines how such locally grounded causal knowledge can be structured for AI systems while keeping track of where that knowledge came from, and how the guidance those systems produce can be reviewed by the communities it is meant to serve.",
-    "image": "https://ai4gmh.cs.toronto.edu/assests/banners/PCR_overview.jpg",
-    "url": "https://aridhasan.github.io/projects/community-mental-health/",
+    "images": "https://ai4gmh.cs.toronto.edu/assets/banners/PCR_overview.jpg",
+    "urls": "https://aridhasan.github.io/projects/community-mental-health/",
     "pdf": "",
     "doi": "",
-    "imageCredit": "NA",
-    "imageCreditUrl": "NA"
+    "imageCredits": "",
+    "imageCreditUrls": ""
   },
   {
     "title": "Enhancing Mental Health Counseling Support in Bangladesh using Culturally-Grounded Knowledge",
@@ -51,11 +51,11 @@
       "Datasets"
     ],
     "abstract": "Large language models (LLMs) show promise in generating supportive responses for mental health and counseling applications. However, their responses often lack cultural sensitivity, contextual grounding, and clinically appropriate guidance. This work addresses the gap of how to systematically incorporate domain-specific, clinically validated knowledge into LLMs to improve counseling quality. We utilize and compare two approaches, retrieval-augmented generation (RAG) and a knowledge graph (KG)–based method, designed to support para-counselors. Our KG is constructed manually and clinically validated, capturing causal relationships between stressors, interventions, and outcomes, with contributions from multidisciplinary people. We evaluated multiple LLMs in both settings using BERTScore F1 and SBERT cosine similarity, as well as human evaluation across five metrics, which is designed to directly measure the effectiveness of counseling beyond similarity at the surface level. The results show that KG-based approaches consistently improve contextual relevance, clinical appropriateness, and practical usability compared to RAG alone, demonstrating that structured, expert-validated knowledge plays a critical role in addressing LLMs limitations in counseling tasks.",
-    "image": "https://ai4gmh.cs.toronto.edu/assests/banners/methodology.png",
-    "url": "https://aclanthology.org/2026.clpsych-1.13/",
+    "images": "https://ai4gmh.cs.toronto.edu/assets/banners/methodology.png",
+    "urls": "https://aclanthology.org/2026.clpsych-1.13/",
     "pdf": "https://aclanthology.org/2026.clpsych-1.13.pdf",
     "doi": "10.18653/v1/2026.clpsych-1.13",
-    "imageCredit": "NA",
-    "imageCreditUrl": "NA"
+    "imageCredits": "",
+    "imageCreditUrls": ""
   }
 ]
